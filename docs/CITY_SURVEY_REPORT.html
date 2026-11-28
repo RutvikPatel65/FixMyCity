@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FixMyCity City Survey Report</title>
+<style>
+  body{font-family:Inter,system-ui,sans-serif;max-width:860px;margin:0 auto;padding:32px 20px;color:#1f2937;line-height:1.55}
+  h1{font-family:Poppins,Inter,sans-serif;margin:0 0 4px}
+  h2{margin-top:36px;border-bottom:2px solid #e5e7eb;padding-bottom:6px}
+  .by{color:#6b7280;margin:0 0 24px}
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+  .tile{background:#f3f4f6;border-radius:10px;padding:14px}
+  .tile b{display:block;font-size:28px;color:#0f766e}
+  .bar{display:flex;align-items:center;gap:10px;margin:6px 0}
+  .bar span.l{flex:0 0 260px;font-size:14px}
+  .bar span.t{flex:1;background:#e5e7eb;border-radius:6px;height:16px}
+  .bar span.f{display:block;height:16px;border-radius:6px;background:#0f766e}
+  .bar span.n{flex:0 0 70px;font-size:13px;color:#4b5563;text-align:right}
+  table{border-collapse:collapse;width:100%;font-size:14px}
+  th,td{border:1px solid #e5e7eb;padding:6px 10px;text-align:left}
+  th{background:#f9fafb}
+  .note{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 14px;font-size:14px}
+  @media(max-width:600px){.bar span.l{flex-basis:140px}}
+</style>
+</head>
+<body>
+<h1>FixMyCity City Survey Report</h1>
+<p class="by">Survey created by Samar &middot; Cities: Ahmedabad, Vadodara, Surat &middot; 19 responses &middot; 27&ndash;29 Nov 2026</p>
+
+<div class="tiles">
+  <div class="tile"><b>19</b>residents surveyed</div>
+  <div class="tile"><b>74%</b>never reported to authorities (14 of 19)</div>
+  <div class="tile"><b>37%</b>don't know how to report (7 of 19)</div>
+  <div class="tile"><b>63%</b>would or might use an app (12 of 19)</div>
+</div>
+
+<h2>Key findings</h2>
+<ol>
+  <li><b>Broken streetlights and potholes tie as the top problem</b> (5 each as the problem that affects people most). Potholes were named most often overall (8 of 19), then traffic congestion and streetlights (7 each).</li>
+  <li><b>Most problems go unreported.</b> Only 5 of 19 reported (4 reported, and 1 more reported but was ignored). Another 7 said they don't know how to report. That gap is what FixMyCity addresses.</li>
+  <li><b>The problems are frequent.</b> 9 of 19 face them daily or several times a week; 6 face them daily.</li>
+  <li><b>Interest in an app is real but not universal.</b> 10 said yes, 2 maybe, 7 no.</li>
+  <li><b>Vadodara is the most affected here</b>, with potholes (4 of 9 residents) and streetlights (3 of 9) as the main issues. Ahmedabad leans to traffic congestion and footpaths.</li>
+</ol>
+
+<h2>Problem that affects you the most</h2>
+<div class="bar"><span class="l">Broken streetlights</span><span class="t"><span class="f" style="width:26%"></span></span><span class="n">5 (26%)</span></div>
+<div class="bar"><span class="l">Potholes and damaged roads</span><span class="t"><span class="f" style="width:26%"></span></span><span class="n">5 (26%)</span></div>
+<div class="bar"><span class="l">Poor footpaths</span><span class="t"><span class="f" style="width:21%"></span></span><span class="n">4 (21%)</span></div>
+<div class="bar"><span class="l">Traffic congestion</span><span class="t"><span class="f" style="width:16%"></span></span><span class="n">3 (16%)</span></div>
+<div class="bar"><span class="l">Garbage and waste management</span><span class="t"><span class="f" style="width:5%"></span></span><span class="n">1 (5%)</span></div>
+<div class="bar"><span class="l">Open manholes</span><span class="t"><span class="f" style="width:5%"></span></span><span class="n">1 (5%)</span></div>
+
+<h2>All problems mentioned (multiple choice)</h2>
+<div class="bar"><span class="l">Potholes and damaged roads</span><span class="t"><span class="f" style="width:42%"></span></span><span class="n">8 (42%)</span></div>
+<div class="bar"><span class="l">Traffic congestion</span><span class="t"><span class="f" style="width:37%"></span></span><span class="n">7 (37%)</span></div>
+<div class="bar"><span class="l">Broken streetlights</span><span class="t"><span class="f" style="width:37%"></span></span><span class="n">7 (37%)</span></div>
+<div class="bar"><span class="l">Poor footpaths</span><span class="t"><span class="f" style="width:32%"></span></span><span class="n">6 (32%)</span></div>
+<div class="bar"><span class="l">Poor drainage and waterlogging</span><span class="t"><span class="f" style="width:16%"></span></span><span class="n">3 (16%)</span></div>
+<div class="bar"><span class="l">Open manholes</span><span class="t"><span class="f" style="width:16%"></span></span><span class="n">3 (16%)</span></div>
+<div class="bar"><span class="l">Garbage and waste management</span><span class="t"><span class="f" style="width:16%"></span></span><span class="n">3 (16%)</span></div>
+
+<h2>Have you reported these problems?</h2>
+<div class="bar"><span class="l">Don't know how to report</span><span class="t"><span class="f" style="width:37%"></span></span><span class="n">7 (37%)</span></div>
+<div class="bar"><span class="l">No</span><span class="t"><span class="f" style="width:37%"></span></span><span class="n">7 (37%)</span></div>
+<div class="bar"><span class="l">Yes</span><span class="t"><span class="f" style="width:21%"></span></span><span class="n">4 (21%)</span></div>
+<div class="bar"><span class="l">Reported, but no action was taken</span><span class="t"><span class="f" style="width:5%"></span></span><span class="n">1 (5%)</span></div>
+
+<h2>How often, and would you use an app?</h2>
+<table>
+  <tr><th>Frequency</th><th>Responses</th><th>Would use a website or app</th><th>Responses</th></tr>
+  <tr><td>Daily</td><td>6</td><td>Yes</td><td>10</td></tr>
+  <tr><td>Several times a week</td><td>3</td><td>Maybe</td><td>2</td></tr>
+  <tr><td>Once a week</td><td>3</td><td>No</td><td>7</td></tr>
+  <tr><td>Occasionally</td><td>7</td><td></td><td></td></tr>
+</table>
+
+<h2>By city (most affecting problem)</h2>
+<table>
+  <tr><th>City</th><th>Residents</th><th>Top problems</th></tr>
+  <tr><td>Vadodara</td><td>9</td><td>Potholes 4, streetlights 3, footpaths 1, open manholes 1</td></tr>
+  <tr><td>Ahmedabad</td><td>7</td><td>Traffic 3, footpaths 2, streetlights 1, potholes 1</td></tr>
+  <tr><td>Surat</td><td>3</td><td>Streetlights 1, garbage 1, footpaths 1</td></tr>
+</table>
+<p>Most responses came from Nizampura (3), then Navrangpura, Waghodia Road, Fatehgunj and Naranpura (2 each).</p>
+
+<h2>Age groups</h2>
+<p>Above 60: 6 &middot; 26&ndash;40: 5 &middot; 18&ndash;25: 5 &middot; 41&ndash;60: 3. Of the 6 residents above 60, 4 would use an app, so the app should stay simple and readable.</p>
+
+<h2>What this means for FixMyCity</h2>
+<ul>
+  <li><b>Lead with streetlights, potholes and footpaths.</b> These are the problems residents feel most, and all three are already report categories.</li>
+  <li><b>Make reporting obvious.</b> 37% don't know how to report, so a short, guided report flow and the Take the tour button on Home matter.</li>
+  <li><b>Show follow-up.</b> The one respondent who reported and got no action shows why status timelines, overdue badges and the Repeat Issue Radar are useful.</li>
+  <li><b>Gaps to consider:</b> traffic congestion was named by 7 people but is not a report category.</li>
+</ul>
+
+</body>
+</html>
